@@ -20,8 +20,8 @@ A role-wise guide to NXTOPS (NxtWave's training and placement app). Pick a role 
 
 ## The guide
 
-- **15 roles:** Student, Instructor, ASE, Mentor, Pool Manager, CRM, ISE, PSM, Company contact, COS, Coordinator, Student Coordinator, Admin, PM Class Tracker and Developer. Shared tools, Intensive Offline, flows, glossary and troubleshooting have their own sections.
-- **Live captures:** 188 features. 107 were captured live with a narrated video; the rest were documented from the code.
+- **14 roles:** Student, Instructor, ASE, Mentor, Pool Manager, CRM, ISE, PSM, Company contact, COS, Coordinator, Student Coordinator, Admin and PM Class Tracker. Shared tools, Intensive Offline, flows, glossary and troubleshooting have their own sections.
+- **Live captures:** 178 features. 107 were captured live with a narrated video; the rest were documented from the code.
 - **Step links:** clicking a step jumps the video to the moment that step is spoken.
 - **Dummy data:** screenshots and videos were recorded in the real app on a test database. Every name, company, email and phone in them is invented.
 - **Steps not taken:** where a feature's last button would send email, call AI or change HubSpot, the Learning Portal or BigQuery, the guide shows everything up to that button. That button was never pressed, and the feature is marked "Documented from code".
