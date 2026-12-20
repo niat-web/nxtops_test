@@ -15,7 +15,9 @@ Each workspace has its own home page, sidebar, role guides, flows, glossary, tro
 
 ## Voice
 
-**Every video has a male English voiceover.** It was made with Sarvam text-to-speech (model Bulbul v4, voice **Kalpit**, English, speed **1.10x**). Each feature clip reads the feature's title and purpose, then every step as it happens on screen, then the result. Each full walkthrough starts by naming the workspace and the role, and every title card is spoken. Turn your sound on.
+**Every video has a male English voiceover** made with Sarvam text-to-speech (model Bulbul v4, voice **Kalpit**, English, speed **1.10x**). It talks like a colleague showing you the screen: "Let's see how to…", then "First…", "Next…", "Finally…", and "And that's it" with the result. NXTOPS is spoken as "Next Ops".
+
+Each full walkthrough opens with "In this Next Ops guide, I'll explain all the features and functions of the … role", moves between features with natural lines such as "Next, let's look at…", and ends with a short wrap-up. Every feature in a walkthrough starts with an animated title card (sliding title, accent bar and a progress bar). Turn your sound on.
 
 ## Open it
 
