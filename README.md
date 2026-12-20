@@ -1,4 +1,4 @@
-# NXTOPS Knowledge Transfer guide (with voice)
+# NXTOPS Guide (with voice)
 
 A role-wise guide to NXTOPS (NxtWave's training and placement app). Pick a role and learn every feature it uses: where it is, the steps, screenshots, a short video of each feature and one full walkthrough video per role.
 
