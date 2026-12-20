@@ -260,7 +260,8 @@ details.toggle > div { padding: 2px 0 8px 22px; }
 .ws-option { display: flex; align-items: center; gap: 10px; width: 100%; padding: 10px; border: 0; border-radius: 8px; background: transparent; color: var(--ink); font: 500 14px var(--font); cursor: pointer; text-align: left; }
 .ws-option:hover { background: var(--hover); }
 .ws-option[aria-selected="true"] { background: var(--c-blue); }
-.ws-option img { height: 30px; max-width: 150px; object-fit: contain; }
+.ws-option { padding: 12px 14px; }
+.ws-option img { height: 34px; max-width: 190px; object-fit: contain; }
 .ws-option .ws-check { margin-left: auto; color: #2f6fb3; font-weight: 700; }
 .ws-option .ws-opt-label { display: block; font-size: 12px; color: var(--muted); }
 :root[data-theme="dark"] .ws-logo, :root[data-theme="dark"] .ws-option img { background: #fff; border-radius: 6px; padding: 2px 4px; }
@@ -420,8 +421,9 @@ window.KT = {"meta":{"title":"NXTOPS Guide","version":"1.0","date":"2026-12-20",
     wsButton.setAttribute("aria-label", "Workspace: " + w.label + ". Change workspace");
     wsMenu.innerHTML = WS_ORDER.map(function (id) {
       var x = WSDATA[id];
-      return '<button class="ws-option" type="button" role="option" data-ws="' + id + '" aria-selected="' + (id === WS) + '">' +
-        (x.logo ? '<img src="' + esc(x.logo) + '" alt="" />' : "") + "<span>" + esc(x.label) + '<span class="ws-opt-label">' + x.roles.length + " roles</span></span>" +
+      // Logo only: the logo already names the workspace (the label stays for screen readers).
+      return '<button class="ws-option" type="button" role="option" data-ws="' + id + '" aria-selected="' + (id === WS) + '" aria-label="' + esc(x.label) + '" title="' + esc(x.label) + '">' +
+        (x.logo ? '<img src="' + esc(x.logo) + '" alt="" />' : "<span>" + esc(x.label) + "</span>") +
         (id === WS ? '<span class="ws-check" aria-hidden="true">✓</span>' : "") + "</button>";
     }).join("");
   }
@@ -490,7 +492,7 @@ window.KT = {"meta":{"title":"NXTOPS Guide","version":"1.0","date":"2026-12-20",
     setCrumbs([homeCrumb()]);
     var io = WS === "io";
     var cols = (GROUPS[WS] || []).filter(function (g) { return g.roles.some(function (id) { return roleWs[id] === WS; }); }).length;
-    return pageHead(io ? "iohome" : "home", io ? "Intensive Offline" : "NIAT & Academy", io ? "NXTOPS Guide · Intensive Offline workspace" : "NXTOPS Guide · NIAT & Academy workspace (default)", "home-top") +
+    return pageHead(io ? "iohome" : "home", "NXTOPS Guide", io ? "Intensive Offline workspace" : "NIAT & Academy workspace (default)", "home-top") +
       callout(io ? "iohome" : "home", "bg-blue", io
         ? "<p><strong>Welcome to the Intensive Offline workspace.</strong> Placements for the offline programme: its own students, deals, Eligible Pool and Class Tracker. Pick your role to open its guide. Every page here uses <code>/intensive-offline/</code> addresses.</p>"
         : "<p><strong>Welcome to NXTOPS.</strong> Pick your role below to open your guide: every feature you use, where to find it, the exact steps, screenshots, and a video of it being done in the app.</p>") +
