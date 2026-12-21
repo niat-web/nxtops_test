@@ -492,7 +492,7 @@ window.KT = {"meta":{"title":"NXTOPS Guide","version":"1.0","date":"2026-12-20",
     setCrumbs([homeCrumb()]);
     var io = WS === "io";
     var cols = (GROUPS[WS] || []).filter(function (g) { return g.roles.some(function (id) { return roleWs[id] === WS; }); }).length;
-    return pageHead(io ? "iohome" : "home", "NXTOPS Guide", io ? "Intensive Offline workspace" : "NIAT & Academy workspace (default)", "home-top") +
+    return pageHead(io ? "iohome" : "home", "NXTOPS Guide", io ? "Intensive Offline workspace" : "NIAT & Academy workspace", "home-top") +
       callout(io ? "iohome" : "home", "bg-blue", io
         ? "<p><strong>Welcome to the Intensive Offline workspace.</strong> Placements for the offline programme: its own students, deals, Eligible Pool and Class Tracker. Pick your role to open its guide. Every page here uses <code>/intensive-offline/</code> addresses.</p>"
         : "<p><strong>Welcome to NXTOPS.</strong> Pick your role below to open your guide: every feature you use, where to find it, the exact steps, screenshots, and a video of it being done in the app.</p>") +
